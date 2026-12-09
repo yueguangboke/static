@@ -1,3 +1,15 @@
 /upload/*
   ! Cache-Control
   Cache-Control: public, max-age=2592000, immutable
+
+/apps/upload/*
+  ! Cache-Control
+  Cache-Control: public, max-age=2592000, immutable
+
+/movie/upload/*
+  ! Cache-Control
+  Cache-Control: public, max-age=2592000, immutable
+
+/google/upload/*
+  ! Cache-Control
+  Cache-Control: public, max-age=2592000, immutable
